@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Q99DCqQdAes=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\kolia\\Рабочий стол\\labs oop\\HotelBookingSystem\\HotelBookingSystem.DAL\\HotelBookingSystem.DAL.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\kolia\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

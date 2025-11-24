@@ -1,0 +1,51 @@
+[
+  {
+    "Id": 1,
+    "Name": "Готель1",
+    "Description": null,
+    "City": "Київ",
+    "Rooms": [
+      {
+        "Number": 21,
+        "PricePerNight": 2000.0,
+        "Capacity": 2
+      },
+      {
+        "Number": 20,
+        "PricePerNight": 1000.0,
+        "Capacity": 2
+      }
+    ]
+  },
+  {
+    "Id": 2,
+    "Name": "Hotel1",
+    "Description": null,
+    "City": "Kyiv",
+    "Rooms": [
+      {
+        "Number": 10,
+        "PricePerNight": 1000.0,
+        "Capacity": 2
+      },
+      {
+        "Number": 3,
+        "PricePerNight": 10000.0,
+        "Capacity": 2
+      }
+    ]
+  },
+  {
+    "Id": 3,
+    "Name": "HotelNumberOne",
+    "Description": null,
+    "City": "Kyiv",
+    "Rooms": [
+      {
+        "Number": 10,
+        "PricePerNight": 100000.0,
+        "Capacity": 2
+      }
+    ]
+  }
+]

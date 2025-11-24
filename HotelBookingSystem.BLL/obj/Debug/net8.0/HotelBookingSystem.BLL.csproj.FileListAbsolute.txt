@@ -1,0 +1,15 @@
+C:\Users\kolia\Рабочий стол\labs oop\HotelBookingSystem\HotelBookingSystem.BLL\bin\Debug\net8.0\HotelBookingSystem.BLL.deps.json
+C:\Users\kolia\Рабочий стол\labs oop\HotelBookingSystem\HotelBookingSystem.BLL\bin\Debug\net8.0\HotelBookingSystem.BLL.dll
+C:\Users\kolia\Рабочий стол\labs oop\HotelBookingSystem\HotelBookingSystem.BLL\bin\Debug\net8.0\HotelBookingSystem.BLL.pdb
+C:\Users\kolia\Рабочий стол\labs oop\HotelBookingSystem\HotelBookingSystem.BLL\bin\Debug\net8.0\HotelBookingSystem.DAL.dll
+C:\Users\kolia\Рабочий стол\labs oop\HotelBookingSystem\HotelBookingSystem.BLL\bin\Debug\net8.0\HotelBookingSystem.DAL.pdb
+C:\Users\kolia\Рабочий стол\labs oop\HotelBookingSystem\HotelBookingSystem.BLL\obj\Debug\net8.0\HotelBookingSystem.BLL.csproj.AssemblyReference.cache
+C:\Users\kolia\Рабочий стол\labs oop\HotelBookingSystem\HotelBookingSystem.BLL\obj\Debug\net8.0\HotelBookingSystem.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kolia\Рабочий стол\labs oop\HotelBookingSystem\HotelBookingSystem.BLL\obj\Debug\net8.0\HotelBookingSystem.BLL.AssemblyInfoInputs.cache
+C:\Users\kolia\Рабочий стол\labs oop\HotelBookingSystem\HotelBookingSystem.BLL\obj\Debug\net8.0\HotelBookingSystem.BLL.AssemblyInfo.cs
+C:\Users\kolia\Рабочий стол\labs oop\HotelBookingSystem\HotelBookingSystem.BLL\obj\Debug\net8.0\HotelBookingSystem.BLL.csproj.CoreCompileInputs.cache
+C:\Users\kolia\Рабочий стол\labs oop\HotelBookingSystem\HotelBookingSystem.BLL\obj\Debug\net8.0\HotelBoo.C44410D4.Up2Date
+C:\Users\kolia\Рабочий стол\labs oop\HotelBookingSystem\HotelBookingSystem.BLL\obj\Debug\net8.0\HotelBookingSystem.BLL.dll
+C:\Users\kolia\Рабочий стол\labs oop\HotelBookingSystem\HotelBookingSystem.BLL\obj\Debug\net8.0\refint\HotelBookingSystem.BLL.dll
+C:\Users\kolia\Рабочий стол\labs oop\HotelBookingSystem\HotelBookingSystem.BLL\obj\Debug\net8.0\HotelBookingSystem.BLL.pdb
+C:\Users\kolia\Рабочий стол\labs oop\HotelBookingSystem\HotelBookingSystem.BLL\obj\Debug\net8.0\ref\HotelBookingSystem.BLL.dll

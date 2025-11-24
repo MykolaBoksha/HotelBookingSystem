@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HotelBookingSystem", "HotelBookingSystem\HotelBookingSystem.csproj", "{A1FF0847-754C-4681-8C9C-24888AC6AD15}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HotelBookingSystem.DAL", "HotelBookingSystem.DAL\HotelBookingSystem.DAL.csproj", "{7CEBF333-C4DD-4425-8BBB-A309F4062E77}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HotelBookingSystem.BLL", "HotelBookingSystem.BLL\HotelBookingSystem.BLL.csproj", "{BD5299CD-03AD-48BC-BC50-8C59C5422B24}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HotelBookingSystem.Tests", "HotelBookingSystem.Tests\HotelBookingSystem.Tests.csproj", "{89341AA6-7AD7-42C6-92F6-EB6FA05D0925}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1FF0847-754C-4681-8C9C-24888AC6AD15}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1FF0847-754C-4681-8C9C-24888AC6AD15}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1FF0847-754C-4681-8C9C-24888AC6AD15}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1FF0847-754C-4681-8C9C-24888AC6AD15}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7CEBF333-C4DD-4425-8BBB-A309F4062E77}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7CEBF333-C4DD-4425-8BBB-A309F4062E77}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7CEBF333-C4DD-4425-8BBB-A309F4062E77}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7CEBF333-C4DD-4425-8BBB-A309F4062E77}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BD5299CD-03AD-48BC-BC50-8C59C5422B24}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD5299CD-03AD-48BC-BC50-8C59C5422B24}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD5299CD-03AD-48BC-BC50-8C59C5422B24}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD5299CD-03AD-48BC-BC50-8C59C5422B24}.Release|Any CPU.Build.0 = Release|Any CPU
+		{89341AA6-7AD7-42C6-92F6-EB6FA05D0925}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{89341AA6-7AD7-42C6-92F6-EB6FA05D0925}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{89341AA6-7AD7-42C6-92F6-EB6FA05D0925}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{89341AA6-7AD7-42C6-92F6-EB6FA05D0925}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
