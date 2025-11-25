@@ -26,6 +26,37 @@ namespace HotelBookingSystem.BLL.Services
             _repository.SaveAll(clients);
         }
 
+        public void DeleteClient(int id)
+        {
+            var clients = _repository.GetAll();
+            var client = clients.FirstOrDefault(c => c.Id == id);
+            if (client == null) throw new EntityNotFoundException("Клієнта не знайдено");
+            clients.Remove(client);
+            _repository.SaveAll(clients);
+        }
+
+        public void UpdateClient(Client updatedClient)
+        {
+            var clients = _repository.GetAll();
+            var existing = clients.FirstOrDefault(c => c.Id == updatedClient.Id);
+            if (existing == null) throw new EntityNotFoundException("Клієнта не знайдено");
+
+            existing.FirstName = updatedClient.FirstName;
+            existing.LastName = updatedClient.LastName;
+            existing.PhoneNumber = updatedClient.PhoneNumber;
+            _repository.SaveAll(clients);
+        }
+
+        public List<Client> GetAllSorted(string sortBy) // name або surname
+        {
+            var clients = _repository.GetAll();
+            if (sortBy == "name")
+                return clients.OrderBy(c => c.FirstName).ToList();
+            if (sortBy == "surname")
+                return clients.OrderBy(c => c.LastName).ToList();
+            return clients;
+        }
+
         public List<Client> GetAll() => _repository.GetAll();
     }
 }

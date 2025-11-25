@@ -10,3 +10,4 @@ C:\Users\kolia\Рабочий стол\labs oop\HotelBookingSystem\HotelBookingS
 C:\Users\kolia\Рабочий стол\labs oop\HotelBookingSystem\HotelBookingSystem.DAL\obj\Debug\net8.0\refint\HotelBookingSystem.DAL.dll
 C:\Users\kolia\Рабочий стол\labs oop\HotelBookingSystem\HotelBookingSystem.DAL\obj\Debug\net8.0\HotelBookingSystem.DAL.pdb
 C:\Users\kolia\Рабочий стол\labs oop\HotelBookingSystem\HotelBookingSystem.DAL\obj\Debug\net8.0\ref\HotelBookingSystem.DAL.dll
+C:\Users\kolia\Рабочий стол\labs oop\HotelBookingSystem\HotelBookingSystem.DAL\obj\Debug\net8.0\HotelBookingSystem.DAL.sourcelink.json

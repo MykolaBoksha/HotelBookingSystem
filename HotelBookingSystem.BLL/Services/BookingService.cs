@@ -21,16 +21,16 @@ namespace HotelBookingSystem.BLL.Services
         public void CreateBooking(int hotelId, int clientId, int roomNumber, DateTime start, DateTime end, string text)
         {
             if (start >= end) throw new ValidationException("Дата виїзду має бути пізніше дати заїзду.");
-            
+
             var hotel = _hotelService.GetById(hotelId);
             var room = hotel.Rooms.FirstOrDefault(r => r.Number == roomNumber);
-            
+
             if (room == null) throw new EntityNotFoundException("Номер не існує в цьому готелі.");
 
             var allBookings = _bookingRepo.GetAll();
             //перевірка зайнятості
-            bool isBusy = allBookings.Any(b => 
-                b.HotelId == hotelId && 
+            bool isBusy = allBookings.Any(b =>
+                b.HotelId == hotelId &&
                 b.RoomNumber == roomNumber &&
                 (start < b.EndDate && end > b.StartDate));
 
@@ -68,9 +68,25 @@ namespace HotelBookingSystem.BLL.Services
             var bookings = _bookingRepo.GetAll();
             var booking = bookings.FirstOrDefault(b => b.Id == bookingId);
             if (booking == null) throw new EntityNotFoundException("Замовлення не знайдено.");
-            
+
             booking.RequestText = newText;
             _bookingRepo.SaveAll(bookings);
+        }
+
+        public void CancelBooking(int bookingId)
+        {
+            var bookings = _bookingRepo.GetAll();
+            var booking = bookings.FirstOrDefault(b => b.Id == bookingId);
+            if (booking == null) throw new EntityNotFoundException("Бронювання не знайдено");
+            bookings.Remove(booking);
+            _bookingRepo.SaveAll(bookings);
+        }
+
+        public List<Booking> GetBookingsByPeriod(DateTime start, DateTime end)
+        {
+            return _bookingRepo.GetAll()
+                .Where(b => b.StartDate >= start && b.EndDate <= end)
+                .ToList();
         }
     }
 }

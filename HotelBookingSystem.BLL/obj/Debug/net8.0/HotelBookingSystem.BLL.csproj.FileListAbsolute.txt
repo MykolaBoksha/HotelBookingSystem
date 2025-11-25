@@ -13,3 +13,4 @@ C:\Users\kolia\Рабочий стол\labs oop\HotelBookingSystem\HotelBookingS
 C:\Users\kolia\Рабочий стол\labs oop\HotelBookingSystem\HotelBookingSystem.BLL\obj\Debug\net8.0\refint\HotelBookingSystem.BLL.dll
 C:\Users\kolia\Рабочий стол\labs oop\HotelBookingSystem\HotelBookingSystem.BLL\obj\Debug\net8.0\HotelBookingSystem.BLL.pdb
 C:\Users\kolia\Рабочий стол\labs oop\HotelBookingSystem\HotelBookingSystem.BLL\obj\Debug\net8.0\ref\HotelBookingSystem.BLL.dll
+C:\Users\kolia\Рабочий стол\labs oop\HotelBookingSystem\HotelBookingSystem.BLL\obj\Debug\net8.0\HotelBookingSystem.BLL.sourcelink.json
